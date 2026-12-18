@@ -1,0 +1,151 @@
+:root {
+    --ink: #14213d;
+    --ink-soft: #2b3a5c;
+    --line: #dde4ef;
+    --page: #f3f6fb;
+    --accent: #2f6fed;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px; 
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--page) !important; 
+    color: #1d2535;
+}
+
+h1, h2, h3 {
+    color: var(--ink);
+}
+header.bg-primary {
+    background-color: var(--ink) !important;
+    border-bottom: 3px solid var(--accent);
+}
+
+header h1 {
+    color: #fff;
+    letter-spacing: 0.2px;
+}
+
+header .btn {
+    border-radius: 8px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+header .btn-outline-light:hover {
+    background-color: var(--ink-soft);
+    border-color: var(--ink-soft);
+    color: #fff;
+}
+
+.card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.profile-img {
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50% !important;      
+    border: 5px solid #fff;
+    box-shadow: 0 0 0 3px var(--accent);
+}
+
+#dashboard .card {
+    border-left: 6px solid var(--accent) !important;
+}
+
+.card.text-bg-primary,
+.card.text-bg-info,
+.card.text-bg-warning,
+.card.text-bg-success {
+    border-top: 5px solid rgba(0, 0, 0, 0.25) !important;
+}
+
+.card .display-4 {
+    line-height: 1;
+    margin-top: 0.5rem;
+}
+
+.table-responsive {
+    border-radius: 14px;
+}
+
+thead th {
+    background-color: var(--ink) !important;
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 0.92rem;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) > * {
+    background-color: #f8fafd;
+}
+
+tbody tr:hover > * {
+    background-color: #e8f0ff;
+}
+
+td {
+    overflow-wrap: anywhere; 
+    vertical-align: middle;
+}
+
+#announcements .card {
+    transition: box-shadow 0.2s;
+}
+
+#announcements .card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(20, 33, 61, 0.12) !important;
+}
+
+.badge {
+    font-size: 0.85rem;
+    border-radius: 999px;
+}
+
+footer.bg-dark {
+    background-color: var(--ink) !important;
+    border-top: 3px solid var(--accent);
+}
+
+footer h2 {
+    color: #fff;
+}
+
+footer .btn:hover {
+    background-color: var(--ink-soft);
+    border-color: var(--ink-soft);
+}
+
+@media (max-width: 575.98px) {
+    header h1 {
+        font-size: 1.25rem !important;
+    }
+
+    .profile-img {
+        max-width: 180px;
+    }
+}
+
+a:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid #e8820c;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
